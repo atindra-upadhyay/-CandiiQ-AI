@@ -1,0 +1,16 @@
+{
+  "name": "candiiq-ai",
+  "version": "1.0.0",
+  "description": "CandiiQ AI - AI-Powered Smart Interview Platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node start-dev.js",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "test:payment": "npm --prefix server run test:payment",
+    "test:resume": "npm --prefix server run test:resume",
+    "test:e2e": "node server/verify-auth-payment.js"
+  }
+}
